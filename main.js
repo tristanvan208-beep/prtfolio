@@ -1,0 +1,1 @@
+alert("voici une alerte");
